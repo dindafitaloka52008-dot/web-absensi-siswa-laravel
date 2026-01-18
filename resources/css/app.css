@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Custom theme atau layer kalau perlu */
+@theme {
+  /* contoh custom */
+}
+
+/* Kalau pakai forms plugin, import manual */
+/* @import "@tailwindcss/forms"; */
